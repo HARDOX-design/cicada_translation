@@ -713,7 +713,7 @@ object Tests {
         val old = listOf(topic(0.0, "t0"), topic(100.0, "t1"), topic(200.0, "t2"))
         val reply = listOf(
             NoteTopic(start = 50.0, title = "t3", summary = "s", points = mutableListOf("p1", "p2"), pointTimes = mutableListOf(20.0, 260.0)),
-            NoteTopic(start = 150.0, title = "t4", summary = "s", points = mutableListOf("p3"), pointTimes = mutableListOf(120.0)),
+            NoteTopic(start = 80.0, title = "t4", summary = "s", points = mutableListOf("p3"), pointTimes = mutableListOf(90.0)),
         )
         val merged = NotesEngine.merge(old, 2, reply)
         equal(listOf(0.0, 100.0, 100.0, 100.0), merged.map { it.start }, "tail topic starts never go earlier than previous floor")
