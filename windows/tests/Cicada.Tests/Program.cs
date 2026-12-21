@@ -3973,6 +3973,7 @@ static class Tests
         {
             new() { Start = 0, Title = "t0", Summary = "s0", Points = ["p0"], PointTimes = [0] },
             new() { Start = 300, Title = "t1", Summary = "s1", Points = ["p1"], PointTimes = [300] },
+            new() { Start = 320, Title = "t1b", Summary = "s1b", Points = ["p1b"], PointTimes = [320] },
         };
         var reply = new List<NoteTopic>
         {
